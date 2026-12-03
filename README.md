@@ -64,6 +64,6 @@ Higher Diploma in Information Technology – TMC College
 
 Interested in Data Science, Data Analytics, Artificial Intelligence, and Machine Learning.
 
-- LinkedIn: Add your LinkedIn profile URL
-- GitHub: Add your GitHub profile URL
-- Email: Add your professional email address
+- LinkedIn: https://www.linkedin.com/in/htet-myat-linn-56a22b399/
+- GitHub: (https://github.com/htetmyatlinn-data)
+- Email: htetmyatlin312@gmail.com
